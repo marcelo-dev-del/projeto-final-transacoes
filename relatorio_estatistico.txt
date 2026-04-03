@@ -1,0 +1,10 @@
+Volume por Canal:
+Branch: 868 transações
+ATM: 833 transações
+Online: 811 transações
+
+Média de Saldo por Profissão:
+Engineer: R$ 5486,41
+Retired: R$ 4542,16
+Doctor: R$ 8978,99
+Student: R$ 1570,21
